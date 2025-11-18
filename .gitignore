@@ -1,0 +1,20 @@
+# Ignore large data artifacts and generated outputs
+# Explicit project CSV data files (keep these out of Git history)
+/15-25playerseasons.csv
+/15-25playerseasons2.csv
+/15-25statcast.csv
+/player_birthdays.csv
+
+# Generated outputs and saved models
+/outputs/
+/models/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
